@@ -1,4 +1,4 @@
-# Ledgerly — Personal Expense Tracker
+# Ledgerly: Personal Expense Tracker
 
 **Know exactly how much money you have left, and where it went.**
 
